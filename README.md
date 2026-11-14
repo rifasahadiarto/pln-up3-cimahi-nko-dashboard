@@ -1,10 +1,5 @@
 # PT PLN (Persero) UP3 Cimahi — Dashboard Monitoring Kinerja Organisasi (NKO) & Operasional Jaringan
 
-[![Google Looker Studio](https://img.shields.io/badge/Google-Looker%20Studio-4285F4?style=for-the-badge&logo=Google-Cloud&logoColor=white)](https://lookerstudio.google.com/)
-[![Google Sheets](https://img.shields.io/badge/Google-Sheets%20Database-34A853?style=for-the-badge&logo=Google-Sheets&logoColor=white)](https://developers.google.com/sheets)
-[![Industry](https://img.shields.io/badge/Industry-Energy%20%26%20Utility-F4B400?style=for-the-badge)](https://pln.co.id)
-[![Entity](https://img.shields.io/badge/Entity-PT%20PLN%20UP3%20Cimahi-008080?style=for-the-badge)](https://pln.co.id)
-
 Proyek ini merupakan perancangan dan implementasi sistem Business Intelligence berbasis **Google Looker Studio** dan database terpusat **Google Sheets** untuk memonitor capaian **Nilai Kinerja Organisasi (NKO)** serta keandalan operasional jaringan listrik di seluruh wilayah kerja **PT PLN (Persero) UP3 Cimahi** (mencakup Kota Cimahi dan Kabupaten Bandung Barat).
 
 ---
